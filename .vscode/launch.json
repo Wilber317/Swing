@@ -3,10 +3,17 @@
     "configurations": [
         {
             "type": "java",
+            "name": "hmmm",
+            "request": "launch",
+            "mainClass": "hmmm",
+            "projectName": "hmmm_7501f4e8"
+        },
+        {
+            "type": "java",
             "name": "main",
             "request": "launch",
             "mainClass": "hmmm",
             "projectName": "HmmmProject"
-     }
+        }
     ]
 }
